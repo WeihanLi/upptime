@@ -1,7 +1,7 @@
 url: https://reservation.weihanli.xyz
-status: up
-code: 200
-responseTime: 627
-lastUpdated: 2027-01-01T03:27:11.646Z
+status: down
+code: 502
+responseTime: 1517
+lastUpdated: 2027-01-01T23:54:38.608Z
 startTime: 2023-02-26T12:07:16.000Z
 generator: Upptime <https://github.com/upptime/upptime>
